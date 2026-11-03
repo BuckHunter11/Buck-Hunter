@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20291f">
+  <meta name="description" content="BuckHunter — women's hunting apparel and a community for sharing real hunts, stories, photos, and clips.">
+  <title>BuckHunter — Made for the Hunt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">BUILT FOR THE WOODS. MADE FOR WOMEN. <span>•</span> REAL HUNTERS, REAL STORIES.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="BuckHunter home">
+      <span class="brand-mark" aria-hidden="true">BH</span>
+      <span class="brand-words"><strong>BuckHunter</strong><small>HUNT · WEAR · SHARE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#shop">Shop</a><a href="#about">Our Story</a><a href="#community">Community</a><a href="#submit">Share Your Hunt</a>
+    </nav>
+    <button class="cart-button" id="openCart" aria-label="Open shopping bag">BAG <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image" role="img" aria-label="Wooded landscape at dusk"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">FOR THE WOMEN WHO GET OUT THERE</p>
+        <h1>Good gear.<br><em>Great stories.</em></h1>
+        <p class="hero-copy">Women's hunting apparel and a place to share the moments that keep us coming back.</p>
+        <div class="hero-actions"><a class="button button-light" href="#shop">Shop the collection <span>↗</span></a><a class="text-link light-link" href="#community">Explore the community ↓</a></div>
+      </div>
+      <div class="hero-note"><span class="note-line"></span><span>MADE FOR EARLY MORNINGS<br>AND LONG WALKS OUT</span></div>
+    </section>
+
+    <section class="ticker" aria-label="BuckHunter values"><span>WOMEN IN THE WOODS</span><i>✳</i><span>GEAR FOR REAL SEASONS</span><i>✳</i><span>EVERY HUNT HAS A STORY</span><i>✳</i><span>WOMEN IN THE WOODS</span></section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE FIRST DROP</p><h2>Gear for your<br><em>kind of outdoors.</em></h2></div>
+        <p class="section-intro">Thoughtful designs for women who hunt, hike, scout, and live for time outside. More pieces are on the way.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter products">
+        <button class="filter active" data-filter="all">All gear</button><button class="filter" data-filter="tops">Tops</button><button class="filter" data-filter="layers">Layers</button><button class="filter" data-filter="accessories">Accessories</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="small-note">Product names, photos, prices, and sizes are starter content. Replace them with your real BuckHunter designs before launch.</p>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="manifesto-photo" role="img" aria-label="Sunlight through autumn woods"></div>
+      <div class="manifesto-copy">
+        <p class="eyebrow light">A LITTLE ABOUT US</p>
+        <h2>Not just what<br>you wear. <em>Who you are out there.</em></h2>
+        <p>BuckHunter is being built for women who feel at home in the woods. We’re starting with apparel designed by us, then making room for the stories, photos, and videos that make hunting personal.</p>
+        <p class="signature">See you out there, <span>— BuckHunter</span></p>
+      </div>
+    </section>
+
+    <section class="community section-wrap" id="community">
+      <div class="section-heading community-heading">
+        <div><p class="eyebrow">FROM THE FIELD</p><h2>Real hunts.<br><em>Real people.</em></h2></div>
+        <p class="section-intro">Your first deer, a trail-cam surprise, a hard-earned morning, or a clip you keep replaying. This space is for the moments worth sharing.</p>
+      </div>
+      <div class="community-grid">
+        <article class="community-card feature-card"><div class="community-img img-field"></div><div class="community-card-text"><span class="tag">HUNTING STORIES</span><h3>Every hunt has a story.</h3><p>Tell us what happened, what you learned, or why that day stuck with you.</p><a href="#submit" class="arrow-link">Share your story ↗</a></div></article>
+        <article class="community-card"><div class="community-img img-trail"></div><div class="community-card-text"><span class="tag">TRAIL CAM</span><h3>The one that showed up at 2:13 a.m.</h3><p>Share your favorite trail-camera moments and wildlife photos.</p><a href="#submit" class="arrow-link">Send a photo ↗</a></div></article>
+        <article class="community-card"><div class="community-img img-gear"></div><div class="community-card-text"><span class="tag">VIDEO CLIPS</span><h3>Press record. Share the moment.</h3><p>Send a video link or tell us where to find your clip.</p><a href="#submit" class="arrow-link">Send a clip ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="submit-section" id="submit">
+      <div class="submit-copy"><p class="eyebrow light">YOUR TURN</p><h2>Got a story<br>from the <em>woods?</em></h2><p>Send us your story, photos, or a link to your video. We review submissions before featuring them on BuckHunter.</p><div class="submit-points"><span>01 / Tell us what happened</span><span>02 / Add photos or a video link</span><span>03 / We’ll review it before sharing</span></div></div>
+      <form class="story-form" id="storyForm">
+        <div class="form-row"><label>Your name<input name="name" required placeholder="First and last name"></label><label>Email<input type="email" name="email" required placeholder="you@example.com"></label></div>
+        <label>What are you sending?<select name="type" required><option value="">Choose one</option><option>Hunting story</option><option>Photo / trail-camera picture</option><option>Video clip link</option><option>A little of everything</option></select></label>
+        <label>Story title<input name="title" required placeholder="Give your moment a name"></label>
+        <label>Your story<textarea name="story" rows="4" required placeholder="Where were you? What happened? Why do you remember it?"></textarea></label>
+        <label>Photo or video link <span class="optional">(optional — paste a share link)</span><input name="media" type="url" placeholder="https://"></label>
+        <label class="check-label"><input type="checkbox" name="permission" required><span>I confirm this is my content or I have permission to share it, and BuckHunter may contact me about this submission.</span></label>
+        <button class="button button-light submit-button" type="submit">Prepare submission ↗</button>
+        <p class="form-hint">Before launch, connect this form to a form service so submissions reach you. This starter preview does not send or store entries.</p>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark">BH</span><span class="brand-words"><strong>BuckHunter</strong><small>HUNT · WEAR · SHARE</small></span></a><p>Made for women who love the outdoors.</p><a class="back-top" href="#home">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> BuckHunter. All rights reserved.</span><span>HUNT / WEAR / SHARE</span><a href="mailto:hello@buckhunter.com">Contact</a></div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay" hidden>
+    <button class="overlay-dismiss" id="closeCart" aria-label="Close bag"></button>
+    <aside class="cart-drawer" aria-label="Shopping bag">
+      <div class="cart-head"><h2>Your bag <span id="cartCountDrawer">(0)</span></h2><button id="closeCartX" aria-label="Close bag">✕</button></div>
+      <div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is empty. Find something for your next morning out.</p></div>
+      <div class="cart-foot"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div><p>Shipping and taxes are calculated at checkout.</p><button class="button button-dark" id="checkoutButton">Continue to checkout ↗</button><p class="checkout-note" id="checkoutNote">Checkout will be enabled after your payment provider is connected.</p></div>
+    </aside>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
